@@ -1,0 +1,29 @@
+# .gitignore
+
+# Environment variables
+.env
+.env.local
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+python.exe
+
+# Database
+library.db
+*.sqlite3
+*.db-journal
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
